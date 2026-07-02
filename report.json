@@ -1,0 +1,12 @@
+{
+    "analysis_metadata": {
+        "source_file": "auth.log",
+        "threshold_used": 4,
+        "event_type_audited": "Failed password",
+        "total_matched_events": 10,
+        "total_suspicious_ips": 1
+    },
+    "suspicious_ips": {
+        "192.168.1.15": 5
+    }
+}
